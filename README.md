@@ -22,7 +22,7 @@ A Python-based PDF processing project developed in Google Colab. It helps inspec
 
 ## Getting Started
 
-1. Open the notebook in this repository: `PDF_Processing_Application_Demo_final (1).ipynb`.
+1. Open the notebook in this repository: `PDF_Processing_Application.ipynb`.
 2. Open it in Google Colab (you can upload the notebook to Colab or open it from GitHub).
 3. Follow the notebook setup cells to install or initialize the required dependencies.
 4. Upload the PDF files you want to process using the notebook's file-upload or input-folder workflow.
@@ -40,7 +40,7 @@ Upload the new PDF through the notebook's input/upload step, then run the releva
 
 ## Repository Contents
 
-- `PDF_Processing_Application_Demo_final (1).ipynb` — main project notebook
+- `PDF_Processing_Application.ipynb` — main project notebook
 - `README.md` — project overview and usage instructions
 
 ## Author
