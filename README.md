@@ -46,3 +46,11 @@ Upload the new PDF through the notebook's input/upload step, then run the releva
 ## Author
 
 BALA SRI RAM S.
+
+---
+
+## Ownership
+
+© 2026 **BALA SRI RAM S.** ([balasriram807-afk](https://github.com/balasriram807-afk)). All rights reserved.
+
+This is the original repository. The work may not be copied, redistributed, or submitted as someone else's without written permission. See [LICENSE](LICENSE).
